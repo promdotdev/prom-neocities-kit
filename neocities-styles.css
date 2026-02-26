@@ -1,0 +1,271 @@
+/*
+ * neocities-styles.css
+ * Pure CSS retro / Neocities effects.
+ * No dependencies — drop this into any HTML page.
+ *
+ * Usage:
+ *   <link rel="stylesheet" href="neocities-styles.css">
+ *   <p class="neo-blink">New!</p>
+ *   <div class="neo-marquee"><span>Welcome to my page!</span></div>
+ */
+
+/* ======================================
+   1. Scrolling Marquee
+   ====================================== */
+.neo-marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.neo-marquee > * {
+  display: inline-block;
+  animation: neo-marquee-scroll 12s linear infinite;
+}
+
+@keyframes neo-marquee-scroll {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(-100%); }
+}
+
+/* ======================================
+   2. Blink Text
+   ====================================== */
+.neo-blink {
+  animation: neo-blink-anim 1s step-end infinite;
+}
+
+@keyframes neo-blink-anim {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+/* ======================================
+   3. CRT Scanlines Overlay
+   Apply to a container; adds scanline texture via ::after.
+   ====================================== */
+.neo-scanlines {
+  position: relative;
+}
+
+.neo-scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.15) 2px,
+    rgba(0, 0, 0, 0.15) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ======================================
+   4. Rainbow Cycling Text
+   ====================================== */
+.neo-rainbow {
+  background: linear-gradient(
+    90deg,
+    #ff0000, #ff8800, #ffff00, #00ff00,
+    #0088ff, #8800ff, #ff0088, #ff0000
+  );
+  background-size: 400% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: neo-rainbow-shift 4s linear infinite;
+}
+
+@keyframes neo-rainbow-shift {
+  from { background-position: 0% 50%; }
+  to   { background-position: 400% 50%; }
+}
+
+/* ======================================
+   5. Pixel Border
+   Chunky retro border for containers.
+   ====================================== */
+.neo-pixel-border {
+  border: 3px dashed;
+  padding: 12px;
+  image-rendering: pixelated;
+}
+
+/* ======================================
+   6. Star Cursor Trail
+   Replaces cursor with a crosshair and adds sparkle aura.
+   ====================================== */
+.neo-star-cursor {
+  cursor: crosshair;
+}
+
+/* ======================================
+   7. Guestbook Textarea
+   Classic retro form styling.
+   ====================================== */
+.neo-guestbook {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 14px;
+  background: #ffffcc;
+  color: #000080;
+  border: 2px inset #808080;
+  padding: 8px;
+  resize: vertical;
+}
+
+/* ======================================
+   8. Hit Counter Badge
+   Visitor counter styling — pair with a <span> or <code>.
+   ====================================== */
+.neo-hit-counter {
+  display: inline-block;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  font-weight: bold;
+  color: #00ff00;
+  background: #000000;
+  border: 2px inset #444;
+  padding: 2px 8px;
+  letter-spacing: 2px;
+}
+
+/* ======================================
+   9. Geocities Table
+   Classic table layout with visible cell borders.
+   ====================================== */
+.neo-table {
+  border-collapse: collapse;
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+}
+
+.neo-table th,
+.neo-table td {
+  border: 2px ridge #808080;
+  padding: 4px 8px;
+  background: #ffffee;
+  color: #000;
+}
+
+.neo-table th {
+  background: #000080;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ======================================
+   10. Under Construction Banner
+   Yellow/black hazard stripe.
+   ====================================== */
+.neo-construction {
+  background: repeating-linear-gradient(
+    -45deg,
+    #ffcc00 0px,
+    #ffcc00 10px,
+    #000000 10px,
+    #000000 20px
+  );
+  color: #000;
+  font-family: "Impact", "Arial Black", sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+  padding: 8px 16px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 0 #ffcc00;
+}
+
+/* ======================================
+   11. Webring Nav
+   Classic webring previous/next bar.
+   ====================================== */
+.neo-webring {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  font-family: "Verdana", sans-serif;
+  font-size: 12px;
+  background: #e0e0e0;
+  border: 2px outset #c0c0c0;
+  padding: 6px 12px;
+}
+
+.neo-webring a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+.neo-webring a:visited {
+  color: #551a8b;
+}
+
+/* ======================================
+   12. Retro Link
+   Bright blue, underlined, with hover color change.
+   ====================================== */
+.neo-link {
+  color: #0000ff;
+  text-decoration: underline;
+  font-family: "Times New Roman", serif;
+}
+
+.neo-link:hover {
+  color: #ff0000;
+}
+
+.neo-link:visited {
+  color: #800080;
+}
+
+/* ======================================
+   13. Glitter Text Shadow
+   Colorful text-shadow that mimics glitter text generators.
+   ====================================== */
+.neo-glitter {
+  font-weight: bold;
+  text-shadow:
+    0 0 4px #ff00ff,
+    0 0 8px #00ffff,
+    0 0 12px #ffff00;
+  animation: neo-glitter-pulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neo-glitter-pulse {
+  from { text-shadow: 0 0 4px #ff00ff, 0 0 8px #00ffff, 0 0 12px #ffff00; }
+  to   { text-shadow: 0 0 8px #00ffff, 0 0 12px #ffff00, 0 0 16px #ff00ff; }
+}
+
+/* ======================================
+   14. Beveled Container
+   Classic Windows 95/98 raised panel.
+   ====================================== */
+.neo-bevel {
+  background: #c0c0c0;
+  border: 2px outset #dfdfdf;
+  padding: 8px;
+  font-family: "MS Sans Serif", "Tahoma", sans-serif;
+  font-size: 12px;
+}
+
+.neo-bevel-inset {
+  background: #ffffff;
+  border: 2px inset #808080;
+  padding: 8px;
+  font-family: "MS Sans Serif", "Tahoma", sans-serif;
+  font-size: 12px;
+}
+
+/* ======================================
+   15. Tiled Background Helper
+   Apply to body/container and set --neo-bg-url.
+   ====================================== */
+.neo-tiled-bg {
+  background-image: var(--neo-bg-url);
+  background-repeat: repeat;
+  background-size: auto;
+}

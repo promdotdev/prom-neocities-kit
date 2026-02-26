@@ -1,0 +1,724 @@
+{
+  "name": "prom-neocities-kit",
+  "version": "1.0.0",
+  "description": "Curated retro/Neocities-style web assets for AI-generated pages. Tiling backgrounds, animated GIF dividers, sparkle overlays, 88x31 buttons, pixel icons, and retro badges.",
+  "categories": {
+    "backgrounds": {
+      "description": "Tiling background patterns — dark starscapes, noise textures, pixel art tiles",
+      "count": 25,
+      "assets": [
+        {
+          "file": "backgrounds/bluenoise.gif",
+          "format": "GIF",
+          "size": 2791,
+          "tags": [
+            "dark",
+            "noise",
+            "blue",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/bubbles.gif",
+          "format": "GIF",
+          "size": 4236,
+          "tags": [
+            "dark",
+            "animated",
+            "blue",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/canvas-texture.gif",
+          "format": "GIF",
+          "size": 7782,
+          "tags": [
+            "neutral",
+            "texture",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/checker-blue.png",
+          "format": "PNG",
+          "size": 490,
+          "tags": [
+            "blue",
+            "checker",
+            "pattern",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/cushion-red.gif",
+          "format": "GIF",
+          "size": 1257,
+          "tags": [
+            "red",
+            "texture",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/fire-dark.gif",
+          "format": "GIF",
+          "size": 4776,
+          "tags": [
+            "dark",
+            "animated",
+            "fire",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/floral-pink.png",
+          "format": "PNG",
+          "size": 229706,
+          "tags": [
+            "pink",
+            "floral",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/graph-paper.png",
+          "format": "PNG",
+          "size": 16582,
+          "tags": [
+            "neutral",
+            "grid",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/grid-dark.jpg",
+          "format": "JPG",
+          "size": 690,
+          "tags": [
+            "dark",
+            "grid",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/lightning-black.gif",
+          "format": "GIF",
+          "size": 8538,
+          "tags": [
+            "dark",
+            "animated",
+            "electric",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/magenta-dark.gif",
+          "format": "GIF",
+          "size": 7032,
+          "tags": [
+            "dark",
+            "pink",
+            "magenta",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/orbs-blue.gif",
+          "format": "GIF",
+          "size": 2361,
+          "tags": [
+            "dark",
+            "animated",
+            "blue",
+            "orbs",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/papyrus.gif",
+          "format": "GIF",
+          "size": 4831,
+          "tags": [
+            "neutral",
+            "paper",
+            "texture",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/polkadots.png",
+          "format": "PNG",
+          "size": 3950,
+          "tags": [
+            "pink",
+            "pattern",
+            "polkadots",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/stars-black.gif",
+          "format": "GIF",
+          "size": 13581,
+          "tags": [
+            "dark",
+            "animated",
+            "stars",
+            "space",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/stars-blue-rivendell.gif",
+          "format": "GIF",
+          "size": 2092,
+          "tags": [
+            "dark",
+            "animated",
+            "stars",
+            "blue",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/stars-purple-rivendell.png",
+          "format": "PNG",
+          "size": 5361,
+          "tags": [
+            "dark",
+            "stars",
+            "purple",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/stars-twinkle.gif",
+          "format": "GIF",
+          "size": 2245,
+          "tags": [
+            "dark",
+            "animated",
+            "stars",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-blue-deep.jpg",
+          "format": "JPG",
+          "size": 1120,
+          "tags": [
+            "dark",
+            "blue",
+            "texture",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-blue-shimmer.gif",
+          "format": "GIF",
+          "size": 9622,
+          "tags": [
+            "blue",
+            "animated",
+            "shimmer",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-blue-texture.jpg",
+          "format": "JPG",
+          "size": 5585,
+          "tags": [
+            "blue",
+            "texture",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-blue-wave.gif",
+          "format": "GIF",
+          "size": 7889,
+          "tags": [
+            "blue",
+            "animated",
+            "wave",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-pink-pattern.gif",
+          "format": "GIF",
+          "size": 5136,
+          "tags": [
+            "pink",
+            "pattern",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-pink-soft.jpg",
+          "format": "JPG",
+          "size": 862,
+          "tags": [
+            "pink",
+            "soft",
+            "tile"
+          ]
+        },
+        {
+          "file": "backgrounds/tile-pink-sparkle.gif",
+          "format": "GIF",
+          "size": 5705,
+          "tags": [
+            "pink",
+            "animated",
+            "sparkle",
+            "tile"
+          ]
+        }
+      ]
+    },
+    "dividers": {
+      "description": "Horizontal rule replacements — animated bars, rainbow lines, star dividers",
+      "count": 7,
+      "assets": [
+        {
+          "file": "dividers/arrow-ani.gif",
+          "format": "GIF",
+          "size": 3530,
+          "tags": [
+            "animated",
+            "arrow",
+            "colorful"
+          ]
+        },
+        {
+          "file": "dividers/divider-blob-1.gif",
+          "format": "GIF",
+          "size": 24941,
+          "tags": [
+            "animated",
+            "blob",
+            "colorful"
+          ]
+        },
+        {
+          "file": "dividers/line-blue.gif",
+          "format": "GIF",
+          "size": 531,
+          "tags": [
+            "blue",
+            "simple"
+          ]
+        },
+        {
+          "file": "dividers/line-fire.gif",
+          "format": "GIF",
+          "size": 16874,
+          "tags": [
+            "animated",
+            "fire",
+            "orange"
+          ]
+        },
+        {
+          "file": "dividers/line-pink.gif",
+          "format": "GIF",
+          "size": 56605,
+          "tags": [
+            "pink",
+            "simple"
+          ]
+        },
+        {
+          "file": "dividers/line-star.gif",
+          "format": "GIF",
+          "size": 7410,
+          "tags": [
+            "stars",
+            "animated",
+            "colorful"
+          ]
+        },
+        {
+          "file": "dividers/rainbow-bar.gif",
+          "format": "GIF",
+          "size": 2732,
+          "tags": [
+            "rainbow",
+            "animated",
+            "colorful"
+          ]
+        }
+      ]
+    },
+    "sparkles": {
+      "description": "Decorative sparkle and star animations — scatter these as absolute-positioned overlays",
+      "count": 15,
+      "assets": [
+        {
+          "file": "sparkles/dust-blue.gif",
+          "format": "GIF",
+          "size": 18027,
+          "tags": [
+            "animated",
+            "blue",
+            "particle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-1.gif",
+          "format": "GIF",
+          "size": 15738,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-2.gif",
+          "format": "GIF",
+          "size": 3402,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-3.gif",
+          "format": "GIF",
+          "size": 5210,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-4.gif",
+          "format": "GIF",
+          "size": 17254,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-5.gif",
+          "format": "GIF",
+          "size": 30743,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-6.gif",
+          "format": "GIF",
+          "size": 25457,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-7.gif",
+          "format": "GIF",
+          "size": 4798,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-8.gif",
+          "format": "GIF",
+          "size": 15455,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-blob-9.gif",
+          "format": "GIF",
+          "size": 62119,
+          "tags": [
+            "animated",
+            "sparkle"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-mini.gif",
+          "format": "GIF",
+          "size": 30602,
+          "tags": [
+            "animated",
+            "sparkle",
+            "small"
+          ]
+        },
+        {
+          "file": "sparkles/sparkle-star-white.gif",
+          "format": "GIF",
+          "size": 4905,
+          "tags": [
+            "animated",
+            "star",
+            "white"
+          ]
+        },
+        {
+          "file": "sparkles/star-flyer.gif",
+          "format": "GIF",
+          "size": 23423,
+          "tags": [
+            "animated",
+            "star",
+            "colorful"
+          ]
+        },
+        {
+          "file": "sparkles/star-silver.gif",
+          "format": "GIF",
+          "size": 687,
+          "tags": [
+            "animated",
+            "star",
+            "silver"
+          ]
+        },
+        {
+          "file": "sparkles/starflyer-gold.gif",
+          "format": "GIF",
+          "size": 63318,
+          "tags": [
+            "animated",
+            "star",
+            "gold"
+          ]
+        }
+      ]
+    },
+    "buttons": {
+      "description": "Classic 88x31 pixel web buttons — browser badges, software stamps, retro web culture",
+      "count": 15,
+      "assets": [
+        {
+          "file": "buttons/anybrowser.gif",
+          "format": "GIF",
+          "size": 2060,
+          "tags": [
+            "browser",
+            "web-culture"
+          ]
+        },
+        {
+          "file": "buttons/best-viewed-800x600.gif",
+          "format": "GIF",
+          "size": 969,
+          "tags": [
+            "resolution",
+            "web-culture",
+            "retro"
+          ]
+        },
+        {
+          "file": "buttons/css-valid.gif",
+          "format": "GIF",
+          "size": 840,
+          "tags": [
+            "css",
+            "web-standards"
+          ]
+        },
+        {
+          "file": "buttons/debian.gif",
+          "format": "GIF",
+          "size": 2184,
+          "tags": [
+            "linux",
+            "os",
+            "software"
+          ]
+        },
+        {
+          "file": "buttons/emacs.gif",
+          "format": "GIF",
+          "size": 1286,
+          "tags": [
+            "editor",
+            "software"
+          ]
+        },
+        {
+          "file": "buttons/geocities.gif",
+          "format": "GIF",
+          "size": 2003,
+          "tags": [
+            "hosting",
+            "web-culture",
+            "retro"
+          ]
+        },
+        {
+          "file": "buttons/get-firefox.gif",
+          "format": "GIF",
+          "size": 2595,
+          "tags": [
+            "browser",
+            "firefox",
+            "animated"
+          ]
+        },
+        {
+          "file": "buttons/gimp.gif",
+          "format": "GIF",
+          "size": 2602,
+          "tags": [
+            "software",
+            "graphics"
+          ]
+        },
+        {
+          "file": "buttons/javascript.gif",
+          "format": "GIF",
+          "size": 1163,
+          "tags": [
+            "programming",
+            "web"
+          ]
+        },
+        {
+          "file": "buttons/linux.gif",
+          "format": "GIF",
+          "size": 880,
+          "tags": [
+            "os",
+            "linux"
+          ]
+        },
+        {
+          "file": "buttons/made-with-notepad.gif",
+          "format": "GIF",
+          "size": 1714,
+          "tags": [
+            "editor",
+            "web-culture"
+          ]
+        },
+        {
+          "file": "buttons/powered-by-linux.gif",
+          "format": "GIF",
+          "size": 3978,
+          "tags": [
+            "linux",
+            "os",
+            "animated"
+          ]
+        },
+        {
+          "file": "buttons/tor.gif",
+          "format": "GIF",
+          "size": 1759,
+          "tags": [
+            "privacy",
+            "software"
+          ]
+        },
+        {
+          "file": "buttons/vim.gif",
+          "format": "GIF",
+          "size": 411,
+          "tags": [
+            "editor",
+            "software"
+          ]
+        },
+        {
+          "file": "buttons/yahoo.gif",
+          "format": "GIF",
+          "size": 863,
+          "tags": [
+            "search",
+            "web-culture",
+            "retro"
+          ]
+        }
+      ]
+    },
+    "icons": {
+      "description": "Small decorative icons — stars, fantasy elements, pixel art",
+      "count": 2,
+      "assets": [
+        {
+          "file": "icons/fantasy.gif",
+          "format": "GIF",
+          "size": 3421,
+          "tags": [
+            "animated",
+            "fantasy",
+            "decorative"
+          ]
+        },
+        {
+          "file": "icons/star-yellow.gif",
+          "format": "GIF",
+          "size": 3461,
+          "tags": [
+            "star",
+            "yellow",
+            "animated"
+          ]
+        }
+      ]
+    },
+    "misc": {
+      "description": "Classic web badges and signs — under construction, guestbook, email prompts",
+      "count": 4,
+      "assets": [
+        {
+          "file": "misc/email-me.gif",
+          "format": "GIF",
+          "size": 73592,
+          "tags": [
+            "animated",
+            "email",
+            "badge"
+          ]
+        },
+        {
+          "file": "misc/guestbook.gif",
+          "format": "GIF",
+          "size": 100581,
+          "tags": [
+            "animated",
+            "guestbook",
+            "badge"
+          ]
+        },
+        {
+          "file": "misc/new-sign.gif",
+          "format": "GIF",
+          "size": 311,
+          "tags": [
+            "animated",
+            "badge",
+            "notification"
+          ]
+        },
+        {
+          "file": "misc/under-construction-1.gif",
+          "format": "GIF",
+          "size": 53546,
+          "tags": [
+            "animated",
+            "construction",
+            "badge"
+          ]
+        }
+      ]
+    }
+  },
+  "totalAssets": 68
+}
